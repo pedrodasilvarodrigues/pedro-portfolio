@@ -1,0 +1,32 @@
+﻿# Projeto
+Pedro Portfólio
+
+# Objetivo
+Portfólio profissional em Next.js para Pedro Silva, com visual premium, rotas completas e dados estáticos fáceis de popular.
+
+# Concluído
+- Aplicação Next.js com App Router, Tailwind CSS e TypeScript.
+- Layout global com header fixo, menu mobile, alternância de tema e footer.
+- Páginas Home, Sobre, Projetos, Projeto individual, Produtos, Habilidades, Certificados, Currículo, Blog, Artigo individual e Contato.
+- Dados dinâmicos organizados em `src/data/*.ts`.
+- Estados vazios elegantes para projetos, produtos, certificados e blog.
+- SEO básico por rota e estilos responsivos com suporte a impressão no currículo.
+- Lint, build de produção e verificação visual da home no navegador local concluídos.
+- Textos visíveis revisados com acentos, cedilha e símbolos corrigidos em português.
+- Projetos Conecta Estudos, Agenda, Restaurante e Violão Mestre cadastrados e exibidos em `/projetos`, na Home e em páginas individuais.
+- WhatsApp e email de contato atualizados nos links sociais.
+
+# Pendente
+- Popular produtos, certificados e artigos reais.
+- Adicionar PDFs reais de currículo/certificados.
+- Conectar formulário de contato a um backend ou serviço de email.
+
+# Próximos Passos
+- Rodar `npm install` caso as dependências ainda não estejam completas.
+- Rodar `npm run dev` e revisar o site no navegador.
+- Substituir textos genéricos por informações definitivas do Pedro.
+
+# Observações
+- O projeto final está em `outputs/pedro-portfolio`.
+- As bibliotecas esperadas no briefing estão declaradas em `package.json`: `next-themes`, `framer-motion` e `lucide-react`.
+- O servidor de produção local foi testado em `http://127.0.0.1:3000`.
