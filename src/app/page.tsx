@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import { Icons } from "@/components/icons";
 import { MotionDiv, MotionSection, reveal } from "@/components/motion";
 import { Badge, ButtonLink, Container, EmptyState, SectionHeading } from "@/components/ui";
@@ -10,8 +10,8 @@ export default function Home() {
     <main>
       <section className="relative isolate min-h-screen overflow-hidden pt-36">
         <div className="premium-grid absolute inset-0 opacity-50" />
-        <div className="absolute left-1/2 top-28 -z-10 size-80 -translate-x-1/2 rounded-full bg-indigo-500/20 blur-3xl" />
-        <div className="absolute bottom-10 right-0 -z-10 size-96 rounded-full bg-violet-400/15 blur-3xl" />
+        <div className="absolute left-1/2 top-28 -z-10 size-80 -translate-x-1/2 rounded-full bg-indigo-500/20 blur-3xl animate-ambient-1" />
+        <div className="absolute bottom-10 right-0 -z-10 size-96 rounded-full bg-violet-400/15 blur-3xl animate-ambient-2" />
         <Container className="relative flex min-h-[72vh] flex-col items-center justify-center text-center">
           <MotionDiv {...reveal}>
             <Badge>✦ Disponível para projetos</Badge>
