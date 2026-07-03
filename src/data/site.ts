@@ -7,19 +7,14 @@
 ];
 
 export const metrics = [
-  { value: "12+", label: "Projetos" },
+  { value: "4", label: "Projetos" },
   { value: "8", label: "Tecnologias" },
-  { value: "15", label: "Certificados" },
-  { value: "3", label: "anos de experiência" },
+  { value: "1", label: "anos de experiência" },
 ];
 
 export const stack = ["Next.js", "React", "TypeScript", "Tailwind", "Node.js", "Supabase", "PostgreSQL", "Vercel"];
 
-export const timeline = [
-  { year: "2026", title: "Portfólio premium", description: "Consólidacao de projetos, estudos e produtos digitais em uma experiência unica." },
-  { year: "2025", title: "Full Stack aplicado", description: "Aplicações com Next.js, APIs, bancos relacionais e deploy contínuo." },
-  { year: "2024", title: "Base web moderna", description: "Foco em React, TypeScript, UX, acessibilidade e performance." },
-];
+
 
 export const focusAreas = [
   { title: "Interfaces premium", description: "Produtos com acabamento visual, responsividade e microinterações.", icon: "Sparkles" },
