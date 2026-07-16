@@ -17,7 +17,7 @@ export function SiteFooter() {
         <div className="grid gap-10 md:grid-cols-3">
           <div>
             <h2 className="text-lg font-bold">Pedro Silva</h2>
-            <p className="mt-3 max-w-sm text-sm leading-6 text-[var(--muted)]">Desenvolvedor Full Stack criando produtos digitais com performance, clareza e uma identidade visual precisa.</p>
+            <p className="mt-3 max-w-sm text-sm leading-6 text-[var(--muted)]">Desenvolvedor Full Stack criando sites e aplicações web responsivas com performance e clareza.</p>
           </div>
           <div>
             <h3 className="mb-3 text-sm font-semibold">Navegação rápida</h3>

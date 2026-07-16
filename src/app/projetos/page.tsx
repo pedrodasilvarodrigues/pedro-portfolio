@@ -34,7 +34,7 @@ export default function ProjectsPage() {
                   <div className="mt-6 flex flex-wrap gap-3 text-sm font-semibold">
                     <Link href={`/projetos/${project.slug}`} className="text-indigo-400">Ver case →</Link>
                     <Link href={project.liveUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-[var(--muted)] hover:text-[var(--foreground)]">
-                      Abrir site <Icons.ExternalLink className="size-3.5" />
+                      Acessar site <Icons.ExternalLink className="size-3.5" />
                     </Link>
                   </div>
                 </div>

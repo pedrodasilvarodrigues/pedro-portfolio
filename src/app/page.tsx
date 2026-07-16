@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Icons } from "@/components/icons";
 import { MotionDiv, MotionSection, reveal } from "@/components/motion";
-import { Badge, ButtonLink, Container, EmptyState, SectionHeading } from "@/components/ui";
+import { Badge, ButtonLink, Container, SectionHeading } from "@/components/ui";
 import { projects } from "@/data/projects";
 import { metrics, stack } from "@/data/site";
 
@@ -14,10 +14,10 @@ export default function Home() {
         <div className="absolute bottom-10 right-0 -z-10 size-96 rounded-full bg-violet-400/15 blur-3xl animate-ambient-2" />
         <Container className="relative flex min-h-[72vh] flex-col items-center justify-center text-center">
           <MotionDiv {...reveal}>
-            <Badge>✦ Disponível para projetos</Badge>
+            <Badge>Disponível para projetos</Badge>
             <h1 className="text-gradient mt-7 text-[clamp(48px,10vw,96px)] font-black leading-none tracking-tight">Pedro Silva</h1>
             <p className="mt-5 text-2xl font-semibold text-[var(--muted)] sm:text-3xl">Desenvolvedor Full Stack</p>
-            <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-[var(--muted)] sm:text-lg">Transformo ideias em produtos digitais rápidos, acessíveis e visualmente memoráveis, unindo engenharia sólida com experiência de usuário premium.</p>
+            <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-[var(--muted)] sm:text-lg">Desenvolvedor com 1 ano de experiência criando sites e aplicações web responsivas publicados na Vercel.</p>
             <div className="mt-9 flex flex-wrap justify-center gap-3">
               <ButtonLink href="/projetos">Ver Projetos</ButtonLink>
               <ButtonLink href="/sobre" variant="ghost">Sobre Mim</ButtonLink>
@@ -28,7 +28,7 @@ export default function Home() {
       </section>
 
       <section className="border-y border-[var(--border)] py-8">
-        <Container className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <Container className="grid gap-4 sm:grid-cols-3">
           {metrics.map((metric, index) => (
             <MotionDiv key={metric.label} {...reveal} transition={{ duration: 0.45, delay: index * 0.05 }} className="text-center">
               <p className="text-3xl font-black">{metric.value}</p>
@@ -40,25 +40,26 @@ export default function Home() {
 
       <MotionSection {...reveal} className="py-24">
         <Container>
-          <SectionHeading title="Projetos em destaque" action={<Link href="/projetos" className="text-sm font-semibold text-indigo-400">Ver todos →</Link>} />
-          {projects.length === 0 ? <EmptyState icon="FolderOpen" title="Em breve — projetos a caminho." description="A estrutura já está pronta para receber estudos de caso completos, screenshots e links de deploy." actionLabel="Acompanhe no GitHub" actionHref="https://github.com/" /> : (
-            <div className="grid gap-5 md:grid-cols-2">
-              {projects.slice(0, 2).map((project) => (
-                <Link key={project.slug} href={`/projetos/${project.slug}`} className="border-glow glass rounded-2xl p-6">
-                  <Badge>{project.category}</Badge>
-                  <h3 className="mt-4 text-2xl font-bold">{project.title}</h3>
-                  <p className="mt-3 text-sm leading-6 text-[var(--muted)]">{project.description}</p>
-                  <span className="mt-6 inline-flex text-sm font-semibold text-indigo-400">Ver case →</span>
-                </Link>
-              ))}
-            </div>
-          )}
+          <SectionHeading title="Projetos reais" action={<Link href="/projetos" className="text-sm font-semibold text-indigo-400">Ver todos →</Link>} />
+          <div className="grid gap-5 md:grid-cols-2">
+            {projects.map((project) => (
+              <article key={project.slug} className="border-glow glass rounded-2xl p-6">
+                <Badge>{project.category}</Badge>
+                <h3 className="mt-4 text-2xl font-bold">{project.title}</h3>
+                <p className="mt-3 text-sm leading-6 text-[var(--muted)]">{project.description}</p>
+                <div className="mt-6 flex flex-wrap gap-4 text-sm font-semibold">
+                  <Link href={`/projetos/${project.slug}`} className="text-indigo-400">Ver case →</Link>
+                  <Link href={project.liveUrl} target="_blank" rel="noreferrer" className="text-[var(--muted)] hover:text-[var(--foreground)]">Acessar site →</Link>
+                </div>
+              </article>
+            ))}
+          </div>
         </Container>
       </MotionSection>
 
       <section className="py-10">
         <Container>
-          <SectionHeading eyebrow="Stack principal" title="Tecnologias escolhidas para produto, performance e manutenção" />
+          <SectionHeading eyebrow="Stack real" title="Tecnologias usadas nos projetos publicados" />
           <div className="flex flex-wrap gap-3">
             {stack.map((item) => <span key={item} title={item} className="mono rounded-full border border-[var(--border)] px-4 py-3 text-sm text-[var(--muted)] transition hover:border-indigo-500/40 hover:text-[var(--foreground)]">{item}</span>)}
           </div>
@@ -69,7 +70,7 @@ export default function Home() {
         <Container>
           <div className="border-glow glass rounded-3xl p-8 text-center sm:p-12">
             <h2 className="text-3xl font-black tracking-tight sm:text-5xl">Vamos trabalhar juntos?</h2>
-            <p className="mx-auto mt-4 max-w-xl text-[var(--muted)]">Se você precisa de um site, sistema ou produto digital com acabamento sério, eu posso ajudar do protótipo ao deploy.</p>
+            <p className="mx-auto mt-4 max-w-xl text-[var(--muted)]">Se você precisa de um site ou aplicação web responsiva, posso ajudar a transformar a ideia em uma página publicada.</p>
             <div className="mt-8"><ButtonLink href="/contato">Entrar em contato</ButtonLink></div>
           </div>
         </Container>

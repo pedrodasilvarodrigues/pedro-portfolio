@@ -8,7 +8,7 @@ import { Icons } from "./icons";
 const nav = [
   { href: "/projetos", label: "Projetos" },
   { href: "/sobre", label: "Sobre" },
-  { href: "/blog", label: "Blog" },
+  { href: "/habilidades", label: "Tecnologias" },
   { href: "/contato", label: "Contato" },
 ];
 

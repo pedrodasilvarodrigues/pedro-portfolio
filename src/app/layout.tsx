@@ -13,10 +13,10 @@ export const metadata: Metadata = {
     default: "Pedro Silva | Desenvolvedor Full Stack",
     template: "%s | Pedro Silva",
   },
-  description: "Portfólio profissional de Pedro Silva, desenvolvedor full stack focado em produtos digitais rápidos, acessíveis e bem acabados.",
+  description: "Portfólio profissional de Pedro Silva, desenvolvedor full stack com 1 ano de experiência e 4 projetos publicados.",
   openGraph: {
     title: "Pedro Silva | Desenvolvedor Full Stack",
-    description: "Projetos, habilidades, certificados, currículo e contato de Pedro Silva.",
+    description: "Projetos publicados, tecnologias usadas, currículo e contato de Pedro Silva.",
     type: "website",
     locale: "pt_BR",
   },

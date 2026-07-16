@@ -15,7 +15,7 @@ export default function ContactPage() {
         <ContactForm />
         <aside className="space-y-5">
           <div className="glass rounded-2xl p-6"><h2 className="font-bold">Canais</h2><div className="mt-5 grid gap-3">{socialLinks.map((link) => { const Icon = Icons[link.icon as IconName]; return <Link key={link.label} href={link.href} className="flex items-center gap-3 rounded-xl border border-[var(--border)] px-4 py-3 text-sm hover:border-indigo-500/40"><Icon className="size-4 text-indigo-400" /> {link.label}</Link>; })}</div></div>
-          <div className="glass rounded-2xl p-6"><h2 className="flex items-center gap-2 font-bold"><Icons.MapPin className="size-5 text-indigo-400" /> São Paulo, Brasil</h2><p className="mt-3 text-sm leading-6 text-[var(--muted)]">Disponível para projetos remotos, produtos digitais e parcerias sob demanda.</p></div>
+          <div className="glass rounded-2xl p-6"><h2 className="flex items-center gap-2 font-bold"><Icons.MapPin className="size-5 text-indigo-400" /> São Paulo, Brasil</h2><p className="mt-3 text-sm leading-6 text-[var(--muted)]">Disponível para projetos remotos de sites e aplicações web.</p></div>
         </aside>
       </Container>
     </main>
